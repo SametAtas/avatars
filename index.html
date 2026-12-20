@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avatars by Abdulsamet Atas</title>
+<style>
+:root{color-scheme:light dark;--bg:#f8f6f2;--ink:#48443f;--head:#2e2a26;--soft:#69625a;--line:#e3ded6;--accent:#3d5d84}
+@media (prefers-color-scheme:dark){:root{--bg:#1f2226;--ink:#d9d6d0;--head:#efece6;--soft:#aba79f;--line:#3a3d42;--accent:#abbdd2}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI","Helvetica Neue",Roboto,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:48px 24px 64px}
+h1{color:var(--head);font-size:1.7em;margin:0 0 6px}
+p.lead{margin:0 0 36px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:28px}
+figure{margin:0}
+.frame{aspect-ratio:1;border-radius:50%;overflow:hidden;background:#141a28}
+.frame img,.frame iframe{display:block;width:100%;height:100%;border:0}
+figcaption{margin-top:12px}
+figcaption b{display:block;color:var(--head)}
+figcaption span{display:block;font-size:.92em;color:var(--soft)}
+figcaption a{font-size:.92em;color:var(--accent)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:.9em;color:var(--soft)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Avatars</h1>
+<p class="lead">AI art avatars I make for my homepage. I add new ones over time. Each one is a single file you can drop into a page.</p>
+<div class="grid">
+<figure><div class="frame"><iframe src="avatars/black-hole.html" title="Black hole avatar" loading="lazy" scrolling="no"></iframe></div>
+<figcaption><b>Black hole</b><span>Interactive: tap or drag it.</span><a href="avatars/black-hole.html">Open the file</a></figcaption></figure>
+<figure><div class="frame"><img src="avatars/sheet-scan.svg" alt="Sheet scan avatar"></div>
+<figcaption><b>Sheet scan</b><span>A scan line counts a stack of thin sheets.</span><a href="avatars/sheet-scan.svg">Open the file</a></figcaption></figure>
+<figure><div class="frame"><img src="avatars/neural-pulse.svg" alt="Neural pulse avatar"></div>
+<figcaption><b>Neural pulse</b><span>Signals travel through a small network.</span><a href="avatars/neural-pulse.svg">Open the file</a></figcaption></figure>
+<figure><div class="frame"><img src="avatars/odd-one-out.svg" alt="Odd one out avatar"></div>
+<figcaption><b>Odd one out</b><span>One point in the grid does not fit the pattern.</span><a href="avatars/odd-one-out.svg">Open the file</a></figcaption></figure>
+</div>
+<footer>By Abdulsamet Atas, free to reuse and remix under CC BY 4.0. Homepage: <a href="https://sametatas.github.io">sametatas.github.io</a></footer>
+</main>
+</body>
+</html>
