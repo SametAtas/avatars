@@ -33,6 +33,38 @@ Five newer avatars, each built to match the black hole's level of detail.
 
 All the SVG files are plain SVG with no scripts, so they work in an `<img>` tag, and on GitHub they move. Most of the motion stops for readers who turn on reduced motion, but a few slow motions in the detailed set keep going.
 
+## The progressive set
+
+I made these five one after another, and each has at least twice the detail of the one before it, starting from the quantum loom.
+
+| | | | | |
+|:-:|:-:|:-:|:-:|:-:|
+| <img src="avatars/fractal-mandala.svg" width="120" alt="Fractal mandala"> | <img src="avatars/clockwork-orrery.svg" width="120" alt="Clockwork orrery"> | <img src="avatars/neural-galaxy.svg" width="120" alt="Neural galaxy"> | <img src="avatars/light-cathedral.svg" width="120" alt="Light cathedral"> | <img src="avatars/endless-spiral.svg" width="120" alt="Endless spiral"> |
+| [fractal-mandala.svg](avatars/fractal-mandala.svg) | [clockwork-orrery.svg](avatars/clockwork-orrery.svg) | [neural-galaxy.svg](avatars/neural-galaxy.svg) | [light-cathedral.svg](avatars/light-cathedral.svg) | [endless-spiral.svg](avatars/endless-spiral.svg) |
+
+- **Fractal mandala:** circles packed inside the gaps between other circles, with engraved rosettes.
+- **Clockwork orrery:** gears that mesh as they turn, under a glass orrery with planets and moons.
+- **Neural galaxy:** a spiral galaxy with a network of neurons along its arms.
+- **Light cathedral:** a dome of Penrose tiles, with stained glass and light falling on the initials.
+- **Endless spiral:** a spiral made of smaller copies of itself that keeps zooming in.
+
+### Browser load
+
+More detail means more work for the browser on every frame. The light ones are fine as a profile picture anywhere. The heavy ones can stutter on older phones or drain a laptop battery faster, so they suit a showcase page better than a page that stays open all day.
+
+| Avatar | File size | Load |
+|:--|--:|:--|
+| Quantum loom | 49 KB | Light |
+| Fractal mandala | 52 KB | Light |
+| Neural galaxy | 159 KB | Medium |
+| Clockwork orrery | 55 KB | Medium |
+| Light cathedral | 140 KB | Heavy |
+| Endless spiral | 112 KB | Heavy |
+
+I rated load by how long each file takes to draw compared with the quantum loom. The heavy two take 18 to 20 times as long.
+
+These five use CSS animation only, so all of their motion stops for readers who turn on reduced motion.
+
 ## The black hole in motion
 
 This is how the black hole opens when the page loads. It also reacts when you tap or drag it.
