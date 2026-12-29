@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Brace bird avatar by Abdulsamet Atas">
+<title>Brace bird</title>
+<style>
+.eye{transform-origin:83px 104px;animation:blink 7s ease-in-out infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.glint{animation:glance 7s ease-in-out infinite}
+@keyframes glance{0%,44%,68%,100%{transform:translateX(0)}48%,64%{transform:translateX(-22px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<circle cx="120" cy="120" r="120" fill="#f43d10"/>
+<path d="M120 23A97 97 0 0 0 120 217V200H150V140L162 120L150 100V40H120Z" fill="#fff6ea"/>
+<path d="M120 23H124Q172 23 172 71V78C172 100 189 109.8 215 114.6A5.5 5.5 0 0 1 215 125.4C189 130.2 172 140 172 162V169Q172 217 124 217H120V184H123Q138 184 138 169V156C138 138 146 127 158 120C146 113 138 102 138 84V71Q138 56 123 56H120Z" fill="#15110f"/>
+<g class="eye"><circle cx="83" cy="104" r="31" fill="#15110f"/><rect class="glint" x="84" y="87" width="20" height="20" fill="#fff6ea"/></g>
+</svg>
