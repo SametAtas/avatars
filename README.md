@@ -67,15 +67,18 @@ These five use CSS animation only, so all of their motion stops for readers who 
 
 ## For small sizes
 
-I made these two for my X profile picture, so they have to read when they are tiny. Each one is a bold shape in three flat colors.
+I made these three for my X profile picture, so they have to read when they are tiny. Each one is a bold shape in three flat colors.
 
 | | | |
 |:-:|:-:|:-:|
+| <img src="avatars/curly-caesar.svg" width="140" alt="Curly Caesar"> | <img src="avatars/curly-caesar.svg" width="48" alt="Curly Caesar at 48 pixels"> | <img src="avatars/curly-caesar.svg" width="32" alt="Curly Caesar at 32 pixels"> |
+| [curly-caesar.svg](avatars/curly-caesar.svg) | 48 px | 32 px |
 | <img src="avatars/slider-a.svg" width="140" alt="Slider A"> | <img src="avatars/slider-a.svg" width="48" alt="Slider A at 48 pixels"> | <img src="avatars/slider-a.svg" width="32" alt="Slider A at 32 pixels"> |
 | [slider-a.svg](avatars/slider-a.svg) | 48 px | 32 px |
 | <img src="avatars/brace-bird.svg" width="140" alt="Brace bird"> | <img src="avatars/brace-bird.svg" width="48" alt="Brace bird at 48 pixels"> | <img src="avatars/brace-bird.svg" width="32" alt="Brace bird at 32 pixels"> |
 | [brace-bird.svg](avatars/brace-bird.svg) | 48 px | 32 px |
 
+- **Curly Caesar:** a marble head with curly hair, wearing a laurel wreath made of curly braces. It goes with the marble bust on my GitHub profile. The still picture for X is [curly-caesar-x.png](previews/curly-caesar-x.png).
 - **Slider A:** the letter A with a slider for its crossbar, set most of the way up. The still picture for X is [slider-a-x.png](previews/slider-a-x.png).
 - **Brace bird:** my first try, a bird with a curly brace for a beak and a square pixel of light in its eye. Its still picture is [brace-bird-x.png](previews/brace-bird-x.png).
 
