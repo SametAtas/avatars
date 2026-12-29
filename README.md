@@ -67,14 +67,17 @@ These five use CSS animation only, so all of their motion stops for readers who 
 
 ## For small sizes
 
-I made this one for my X profile picture, so it has to read when it is tiny. It is one bold shape in three flat colors, with no initials.
+I made these two for my X profile picture, so they have to read when they are tiny. Each one is a bold shape in three flat colors.
 
 | | | |
 |:-:|:-:|:-:|
+| <img src="avatars/slider-a.svg" width="140" alt="Slider A"> | <img src="avatars/slider-a.svg" width="48" alt="Slider A at 48 pixels"> | <img src="avatars/slider-a.svg" width="32" alt="Slider A at 32 pixels"> |
+| [slider-a.svg](avatars/slider-a.svg) | 48 px | 32 px |
 | <img src="avatars/brace-bird.svg" width="140" alt="Brace bird"> | <img src="avatars/brace-bird.svg" width="48" alt="Brace bird at 48 pixels"> | <img src="avatars/brace-bird.svg" width="32" alt="Brace bird at 32 pixels"> |
 | [brace-bird.svg](avatars/brace-bird.svg) | 48 px | 32 px |
 
-- **Brace bird:** a bird with a curly brace for a beak and a square pixel of light in its eye. For X, upload the still picture, [brace-bird-x.png](previews/brace-bird-x.png).
+- **Slider A:** the letter A with a slider for its crossbar, set most of the way up. The still picture for X is [slider-a-x.png](previews/slider-a-x.png).
+- **Brace bird:** my first try, a bird with a curly brace for a beak and a square pixel of light in its eye. Its still picture is [brace-bird-x.png](previews/brace-bird-x.png).
 
 ## The black hole in motion
 
