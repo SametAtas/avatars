@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Curly Caesar avatar by Abdulsamet Atas">
+<title>Curly Caesar</title>
+<style>
+.leaf{animation:rustle 7s ease-in-out infinite}
+@keyframes rustle{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-7deg)}80%{transform:rotate(5deg)}90%{transform:rotate(-2deg)}}
+.b{animation-delay:.12s}.c{animation-delay:.24s}.d{animation-delay:.36s}.e{animation-delay:.48s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><path id="brace" d="M-8 0C2 -1 5 -5 5 -12V-15C5 -27 17 -34 37 -34C31 -29 28 -24 27 -16C26 -7 21 -2 11 0C21 2 26 7 27 16C28 24 31 29 37 34C17 34 5 27 5 15V12C5 5 2 1 -8 0Z"/></defs>
+<circle cx="120" cy="120" r="120" fill="#c8143c"/>
+<g transform="translate(6 2)">
+<g fill="#fff4de">
+<path d="M160 60C166 69 169 78 170 88C171 93 170 96 172 100L185 123C188 129 186 133 180 134.5L173.5 136.5C172 139.5 173 142 176 144C180 147 179 151 173.5 152.5C178.5 154 179.5 159 175 162C172.5 164.5 173 167 175 171C178 179 174 189 164 192C154 194 146 192 138 188C134 194 135 201 141 209C145 214 150 217 156 220C130 230 92 230 62 218C74 204 78 186 72 166C44 144 34 106 48 74C64 38 104 22 134 30C148 34 156 46 160 60Z"/>
+<circle cx="60" cy="152" r="16"/><circle cx="74" cy="170" r="13"/><circle cx="46" cy="132" r="18"/><circle cx="38" cy="104" r="20"/><circle cx="46" cy="74" r="21"/><circle cx="68" cy="48" r="22"/><circle cx="98" cy="32" r="22"/><circle cx="130" cy="32" r="20"/><circle cx="154" cy="46" r="17"/><circle cx="165" cy="65" r="12"/>
+</g>
+<g fill="#1f0826">
+<g transform="translate(57 124.1) rotate(-106) scale(.78)"><use class="leaf" href="#brace"/></g>
+<g transform="translate(57.9 93) rotate(-70.5) scale(.78)"><use class="leaf b" href="#brace"/></g>
+<g transform="translate(76.7 68.2) rotate(-35) scale(.78)"><use class="leaf c" href="#brace"/></g>
+<g transform="translate(106.4 59) rotate(0.5) scale(.78)"><use class="leaf d" href="#brace"/></g>
+<g transform="translate(136 68.7) rotate(36) scale(.78)"><use class="leaf e" href="#brace"/></g>
+</g>
+</g>
+</svg>
