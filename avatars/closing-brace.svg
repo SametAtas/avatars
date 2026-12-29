@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Closing Brace avatar by Abdulsamet Atas">
+<title>Closing Brace</title>
+<style>
+.edge{animation:light 9s ease-in-out infinite}
+@keyframes light{0%,50%,100%{fill:#d3b48f}75%{fill:#efe0c8}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<clipPath id="disc"><circle cx="120" cy="120" r="120"/></clipPath>
+<g clip-path="url(#disc)">
+<rect width="240" height="240" fill="#ee3d17"/>
+<path fill="#4f100a" d="M0 0H64V32C104 32 132 46 138 84C140 98 146 110 158 121C144 134 134 150 128 172C122 194 100 202 64 204V240H0Z"/>
+<path class="edge" fill="#d3b48f" d="M64 53C91 53.4 104.8 63.6 107.4 85C109 100 117.6 111 131 122C117.6 133 109 143.6 106 158.5C118 144 132 134 148 121C134 109 125 99 123.6 84C120 52 100 39 64 39Z"/>
+<path fill="#fbf5ea" d="M64 21.5C100 14 130 17.4 147 35.6C152.8 42 157 49.4 159 58C156.6 55.8 153.6 54.6 150.4 54.6C155.4 64 158.6 74 159.8 84C160.4 90 161.6 94.4 164 98C171.4 107.6 178.4 117.4 184 127.6C187.4 133.8 185 138.8 178.8 139.4L171.6 140.2C169.6 140.6 169 142 169.6 143.8C171 147.6 174 150.2 176.8 152.4C178.8 154 178.4 156.6 176 157.6L169.4 160.8L173.6 163.4C177 165.8 176.8 170.4 173.2 172.6C169.2 175.2 168.2 179 169.8 184.4C174.4 199.4 164.4 211.2 147 213C119 216 90 215.6 64 220.4V187.8C89 185.4 102.4 176.6 106 158.5C115 142 126.6 130 141 121C127.6 110 119.2 99 117.6 84.4C114.8 58.6 97 45.6 64 45Z"/>
+</g>
+</svg>
