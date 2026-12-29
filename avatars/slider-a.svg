@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Slider A avatar by Abdulsamet Atas">
+<title>Slider A</title>
+<style>
+.knob{animation:slide 8s ease-in-out infinite}
+@keyframes slide{0%,46%,84%,100%{transform:translateX(0)}58%,72%{transform:translateX(-36px)}}
+.track{transform-origin:87px 146px;animation:fill 8s ease-in-out infinite}
+@keyframes fill{0%,46%,84%,100%{transform:scaleX(1)}58%,72%{transform:scaleX(.49)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<circle cx="120" cy="120" r="120" fill="#ff2d6f"/>
+<path d="M104 26H136L200 199H152L132.4 146H107.6L88 199H40Z" fill="#121014"/>
+<circle cx="87" cy="146" r="15" fill="#fff"/>
+<rect class="track" x="87" y="131" width="71" height="30" fill="#fff"/>
+<circle class="knob" cx="158" cy="146" r="37" fill="#fff"/>
+</svg>
